@@ -8,4 +8,5 @@ public class Author
 
     // Collection de navigation vers les livres
     public ICollection<Book> Books { get; } = new List<Book>();
+
 }
