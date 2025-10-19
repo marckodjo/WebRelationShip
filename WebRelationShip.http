@@ -1,0 +1,6 @@
+@WebRelationShip_HostAddress = http://localhost:5104
+
+GET {{WebRelationShip_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
